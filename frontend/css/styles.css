@@ -512,7 +512,7 @@ section {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 24px;
 }
 
@@ -526,7 +526,6 @@ section {
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
   cursor: default;
 }
-.project-card.featured { grid-column: 1 / -1; }
 .project-card:hover {
   transform: translateY(-4px);
   border-color: rgba(201,168,76,0.35);
@@ -893,10 +892,6 @@ footer {
 }
 
 /* ============ RESPONSIVE & MOBILE NAV ============ */
-@media (max-width: 820px) {
-  .projects-grid { grid-template-columns: 1fr; }
-}
-
 @media (max-width: 760px) {
   .skills-grid { grid-template-columns: 1fr; }
 }

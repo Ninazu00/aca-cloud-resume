@@ -142,7 +142,7 @@
         <p class="skill-scope">Workload hardening, IAM &amp; secrets architecture, and IaC security validation.</p>
         <div class="project-tech">
           <span class="tech-pill">Azure (AKS · ACA · Key Vault)</span>
-          <span class="tech-pill">AWS (ECS · ALB · KMS · IAM)</span>
+          <span class="tech-pill">AWS (IAM · EC2 · KMS · Security)</span>
           <span class="tech-pill">Kubernetes</span>
           <span class="tech-pill">NetworkPolicies</span>
           <span class="tech-pill">OIDC Workload Identity</span>
@@ -160,16 +160,15 @@
           </div>
           <div class="skill-title">Network Security &amp; Architecture</div>
         </div>
-        <p class="skill-scope">Enterprise routing &amp; switching, segmented WAN/datacenter topologies, and traffic visibility.</p>
+        <p class="skill-scope">Enterprise network security reviews, TLS ingress &amp; segmentation, and SPAN-based traffic visibility.</p>
         <div class="project-tech">
           <span class="tech-pill">Cisco CCNA</span>
-          <span class="tech-pill">GRE / IPsec VPN</span>
-          <span class="tech-pill">Spine-Leaf &amp; Hub-and-Spoke</span>
-          <span class="tech-pill">VLANs &amp; Rapid PVST+</span>
+          <span class="tech-pill">LAN/WAN &amp; Wireless Security</span>
           <span class="tech-pill">NGINX Ingress &amp; TLS</span>
           <span class="tech-pill">cert-manager</span>
           <span class="tech-pill">ntopng (SPAN / nDPI)</span>
-          <span class="tech-pill">Packet Tracer</span>
+          <span class="tech-pill">VLANs &amp; Switching</span>
+          <span class="tech-pill">Perimeter &amp; Network Reviews</span>
         </div>
       </div>
 
@@ -285,7 +284,7 @@
       <div class="section-title"><span>Projects</span></div>
     </div>
     <div class="projects-grid">
-      <div class="project-card featured reveal">
+      <div class="project-card reveal">
         <div class="project-header">
           <div>
             <div class="project-tag">Cloud · Kubernetes · DevSecOps</div>
@@ -342,7 +341,7 @@
         </div>
       </div>
 
-      <div class="project-card featured reveal reveal-delay-1">
+      <div class="project-card reveal reveal-delay-1">
         <div class="project-header">
           <div>
             <div class="project-tag">IaC Security · BSc Graduation Project</div>
@@ -366,56 +365,6 @@
           <span class="tech-pill">LLM Remediation</span>
           <span class="tech-pill">Policy-as-Code</span>
           <span class="tech-pill">Unit Testing</span>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-2">
-        <div class="project-header">
-          <div>
-            <div class="project-tag">Cloud Security · AWS · Terraform</div>
-            <div class="project-title">Cloud-Native Identity &amp; Catalogue Service on AWS</div>
-          </div>
-          <a href="https://github.com/Ninazu00/cloud-security-team-38" target="_blank" rel="noopener noreferrer" class="project-link">
-            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            <span>GitHub</span>
-          </a>
-        </div>
-        <ul class="project-items">
-          <li>Architected a 7-service AWS backend (ALB, ECS Fargate, ECR, KMS, Secrets Manager, SES outbox, CloudWatch) provisioned via Terraform (19 resources) and validated against Floci + PostgreSQL 17.</li>
-          <li>Implemented asymmetric RS256 JWT authentication exposed via JWKS, with KMS-sealed signing keys fetched from Secrets Manager and decrypted in memory at boot.</li>
-          <li>Designed hashed, rotating HttpOnly refresh tokens stored in PostgreSQL with reuse-detection session revocation across a 27-endpoint API contract.</li>
-        </ul>
-        <div class="project-tech">
-          <span class="tech-pill">AWS ECS Fargate</span>
-          <span class="tech-pill">ALB</span>
-          <span class="tech-pill">KMS</span>
-          <span class="tech-pill">Secrets Manager</span>
-          <span class="tech-pill">Terraform</span>
-          <span class="tech-pill">RS256 / JWKS</span>
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">PostgreSQL</span>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-3">
-        <div class="project-header">
-          <div>
-            <div class="project-tag">Network Security · Architecture</div>
-            <div class="project-title">Enterprise Multi-Site WAN &amp; Datacenter Network</div>
-          </div>
-        </div>
-        <ul class="project-items">
-          <li>Designed a redundant multi-site enterprise network connecting Cairo HQ to regional branches under a $50,000 hardware budget using dual-ISP edge firewalls and hub-and-spoke GRE/IPsec failover tunnels.</li>
-          <li>Engineered a resilient campus core with full-mesh core/distribution switching, dual-homed floor access switches, Rapid PVST+, and /24 per-VLAN segmentation.</li>
-          <li>Built a spine-leaf datacenter switching fabric with dual-homed server uplinks for predictable east-west throughput and fault isolation.</li>
-        </ul>
-        <div class="project-tech">
-          <span class="tech-pill">GRE / IPsec VPN</span>
-          <span class="tech-pill">Spine-Leaf</span>
-          <span class="tech-pill">Dual-ISP Edge Firewalls</span>
-          <span class="tech-pill">Rapid PVST+</span>
-          <span class="tech-pill">VLAN Segmentation</span>
-          <span class="tech-pill">Cisco Packet Tracer</span>
         </div>
       </div>
     </div>

@@ -1,6 +1,6 @@
 # Cloud Resume — Azure Container Apps Deployment
 
-A full-stack resume site deployed on **Azure Container Apps**, migrated from AKS. Live at [mohamedayman.work](https://mohamedayman.work/)
+A full-stack resume site deployed on **Azure Container Apps**, migrated from the original AKS architecture ([`aks-cloud-resume`](https://github.com/Ninazu00/aks-cloud-resume)). Live at [mohamedayman.work](https://mohamedayman.work/)
 
 ---
 
@@ -9,7 +9,7 @@ A full-stack resume site deployed on **Azure Container Apps**, migrated from AKS
 ```
 Internet → Azure Container Apps Ingress (TLS)
                 │
-        Node.js Backend Container (1-2 replicas)
+        Node.js Backend Container (0-2 replicas)
                 │
         PostgreSQL (Supabase managed)
 ```
@@ -33,6 +33,7 @@ Internet → Azure Container Apps Ingress (TLS)
 - **Auto scaling** — ACA scales between 0–2 replicas
 - **Environment variables** — securely configured in ACA
 - **External access** — HTTPS endpoint automatically provisioned
+- **CI/CD & Security Gate** — GitHub Actions runs `npm audit --audit-level=high` and Jest tests on push (`CI.yml`), then builds the multi-stage non-root image, gates deployment on Trivy `HIGH`/`CRITICAL` CVE scans, and updates ACA (`CD.yaml`)
 
 ---
 
@@ -103,6 +104,7 @@ az containerapp create \
 - HTTPS enabled via ACA external ingress
 
 - Rate limiting enforced at backend
+- Automated `npm audit --audit-level=high` and Trivy container vulnerability scanning (`HIGH`/`CRITICAL`) in GitHub Actions CI/CD
 
 ---
 
