@@ -56,3 +56,22 @@ describe('POST /api/visit', () => {
     expect(res.body).toHaveProperty('error');
   });
 });
+
+describe('Frontend routes', () => {
+  it('GET / serves index.html', async () => {
+    const res = await request(app).get('/');
+
+    expect(res.status).toBe(200);
+    expect(res.headers['content-type']).toMatch(/text\/html/);
+    expect(res.text).toContain('Mohamed Ayman');
+  });
+
+  it('GET /Plans.html falls back cleanly to index.html', async () => {
+    const res = await request(app).get('/Plans.html');
+
+    expect(res.status).toBe(200);
+    expect(res.headers['content-type']).toMatch(/text\/html/);
+    expect(res.text).toContain('Mohamed Ayman');
+    expect(res.text).not.toContain('Senior Year Plan');
+  });
+});

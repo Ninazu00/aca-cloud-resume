@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Ayman</title>
-<link rel="icon" type="png" href="images/favicon.png">
+<meta name="description" content="Mohamed Ayman — Network &amp; Cloud Security portfolio, offensive security experience, education, projects, and certifications.">
+<title>Mohamed Ayman — Network &amp; Cloud Security</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poiret+One&family=Josefin+Sans:wght@300;400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 <!-- NAV -->
-<nav>
-  <a href="Plans.html" class="nav-logo" title="Open senior year plan">MA</a>
+<nav aria-label="Primary navigation">
+  <a href="#hero" class="nav-logo" aria-label="Mohamed Ayman — Back to top">MA</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#education">Education</a></li>
@@ -24,24 +25,24 @@
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-bg"></div>
-  <div class="deco-corner tl"></div>
-  <div class="deco-corner tr"></div>
-  <div class="deco-corner bl"></div>
-  <div class="deco-corner br"></div>
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="deco-corner tl" aria-hidden="true"></div>
+  <div class="deco-corner tr" aria-hidden="true"></div>
+  <div class="deco-corner bl" aria-hidden="true"></div>
+  <div class="deco-corner br" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-plaque"><div class="hero-plaque-in">
       <div class="hero-eyebrow">Welcome to my portfolio</div>
       <h1 class="hero-name">Mohamed<br><span>Ayman</span></h1>
-      <div class="orn"><i></i></div>
-      <p class="hero-tagline">Network Security · Cloud Security · Infrastructure Security<br>Based in Cairo, Egypt · BSc at The British University in Egypt</p>
+      <div class="orn" aria-hidden="true"><i></i></div>
+      <p class="hero-tagline">Network &amp; Cloud Security · Offensive Security<br>Cairo, Egypt · BSc Computer Science at The British University in Egypt</p>
     </div></div>
     <div class="visitor-badge">
-      <span class="pulse"></span>
-      <span><a id="visitor-count">0</a> visitors have passed through here</span>
+      <span class="pulse" aria-hidden="true"></span>
+      <span><span id="visitor-count" class="visitor-count">—</span> visitors have passed through here</span>
     </div>
   </div>
-  <div class="hero-scroll">
+  <div class="hero-scroll" aria-hidden="true">
     <div class="scroll-line"></div>
     <span>Scroll</span>
   </div>
@@ -51,7 +52,7 @@
 <section id="about">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number">01</div>
+      <div class="section-number" aria-hidden="true">01</div>
       <div class="section-eyebrow">Who I am</div>
       <div class="section-title"><span>About Me</span></div>
     </div>
@@ -59,26 +60,26 @@
       <div class="about-text">
         <div class="about-greeting reveal">Hello there</div>
         <p class="about-bio reveal reveal-delay-1">
-          I'm Mohamed Ayman, a Computer Science student at the British University in Egypt pursuing a <strong>First Class Honours degree</strong> with a 4.0 GPA. I'm currently an <strong>Offensive Security Intern at IP Protocol Inc</strong> and a <strong>Ex-Network Security Intern at Petroleum Arrows</strong>, working across Android and web application penetration testing, network security reviews, and vulnerability assessments.
+          I'm Mohamed Ayman, a Computer Science student at The British University in Egypt pursuing a <strong>First Class Honours degree (4.00/4.00 GPA)</strong>. I'm currently an <strong>Offensive Security Intern at IP Protocol Inc</strong> and formerly a <strong>Network Security Intern at Arrows Petroleum</strong>, working across Android and web application penetration testing, network infrastructure security reviews, and vulnerability remediation.
         </p>
         <p class="about-bio reveal reveal-delay-2">
-          I have a strong foundation in programming, data structures, algorithms, automation, and computer architecture, and I believe the best way to learn how to defend systems is to understand how they're broken — which is what drives both my offensive and defensive work.
+          I have a strong foundation in cryptography, network protocols, operating systems, data structures, and algorithms, paired with hands-on cloud security engineering on Kubernetes and Azure — driven by understanding how systems break in order to defend them effectively.
         </p>
         <div class="social-links reveal reveal-delay-3">
-          <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" class="social-btn">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             <span>LinkedIn</span>
           </a>
-          <a href="https://github.com/Ninazu00" target="_blank" class="social-btn">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <a href="https://github.com/Ninazu00" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
             <span>GitHub</span>
           </a>
           <a href="mailto:ba.mohammad2005@gmail.com" class="social-btn">
-            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
             <span>Email</span>
           </a>
-          <a href="https://docs.google.com/document/d/1a1KUI4DUzIR2LXsFx5fOYTIz4adH2HiBWvQ4JyQxqAU/edit?usp=sharing" target="_blank" class="social-btn">
-            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h6"/></svg>
+          <a href="https://docs.google.com/document/d/1a1KUI4DUzIR2LXsFx5fOYTIz4adH2HiBWvQ4JyQxqAU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h6"/></svg>
             <span>CV</span>
           </a>
         </div>
@@ -91,7 +92,7 @@
 <section id="education">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number">02</div>
+      <div class="section-number" aria-hidden="true">02</div>
       <div class="section-eyebrow">Academic background</div>
       <div class="section-title"><span>Education</span></div>
     </div>
@@ -103,12 +104,13 @@
       </div>
       <div class="edu-degree">BSc (Hons) in Computer Science · First Class Honours</div>
       <ul class="edu-items">
-        <li><strong>4.0 / 4.0 GPA</strong></li>
-        <li>Relevant Courses: Ethical Hacking & Penetration Testing <strong>A+</strong>, LAN/WAN Networks & Network Protocols <strong>A+</strong>, Introduction to Cryptography and Systems Security: <strong>A+</strong>, Wireless Networks and Wireless Network Security: <strong>A+</strong>, Operating Systems: <strong>A+</strong>, Object Oriented Programming <strong>A+</strong>, Data Structures &amp; Algorithms <strong>A+</strong>, Database Systems <strong>A</strong>, Computer Architecture <strong>A+</strong></li>
-        <li>Student Representative from Prep Year (2023) — Current</li>
+        <li><strong>4.00 / 4.00 GPA</strong></li>
+        <li>Relevant Courses: Ethical Hacking &amp; Penetration Testing <strong>A+</strong>, LAN/WAN Networks &amp; Network Protocols <strong>A+</strong>, Introduction to Cryptography and Systems Security <strong>A+</strong>, Wireless Networks and Wireless Network Security <strong>A+</strong>, Operating Systems <strong>A+</strong>, Data Structures &amp; Algorithms <strong>A+</strong>, Object Oriented Programming <strong>A+</strong></li>
+        <li>Student Representative from Prep Year (2023) – Current</li>
       </ul>
       <div class="award-badge">
-        🏆 First Place · Web Security CTF · IEEE BUE Student Branch · Prize: 10,000 £ L.E.
+        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        <span>First Place · Web Security CTF · IEEE BUE Student Branch · Prize: 10,000 EGP (L.E.)</span>
       </div>
     </div>
 
@@ -119,7 +121,7 @@
       </div>
       <div class="edu-degree">Cognia Accredited American Diploma · 4.0 GPA</div>
       <ul class="edu-items">
-        <li>English: <strong>99.0%</strong> · Advanced Mathematics: <strong>100.0%</strong> · Physics: <strong>100.0%</strong></li>
+        <li>English: <strong>99.0%</strong> · Adv. Math: <strong>100.0%</strong> · Physics: <strong>100.0%</strong></li>
         <li>ACT: <strong>30/36</strong> · Reading 35/36 · Math 29/36 · Writing 28/36 · Science 27/36</li>
       </ul>
     </div>
@@ -130,7 +132,7 @@
 <section id="experience">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number">03</div>
+      <div class="section-number" aria-hidden="true">03</div>
       <div class="section-eyebrow">Where I've worked</div>
       <div class="section-title"><span>Experience</span></div>
     </div>
@@ -139,13 +141,13 @@
       <div class="exp-card-header">
         <div class="exp-role-wrap">
           <div class="exp-role">Offensive Security Intern</div>
-          <div class="exp-org">IP Protocol Inc</div>
+          <div class="exp-org">IP Protocol Inc · Cairo, Egypt</div>
         </div>
         <div class="exp-date">Jul 2026 – Present</div>
       </div>
       <ul class="exp-items">
-        <li>Conducting hands-on penetration testing across Android and web applications on real-world production apps</li>
-        <li>SSL pinning bypass, static and dynamic analysis, and attack surface mapping</li>
+        <li>Conduct hands-on penetration testing across Android and web applications on real-world production apps, including SSL pinning bypass, static/dynamic analysis, and attack surface mapping</li>
+        <li>Performed a full penetration test on a React Native fintech application using Frida, JADX, and Burp Suite, covering RASP bypass, manifest analysis, exported component exploitation, and traffic interception</li>
       </ul>
     </div>
 
@@ -153,15 +155,14 @@
       <div class="exp-card-header">
         <div class="exp-role-wrap">
           <div class="exp-role">Network Security Intern</div>
-          <div class="exp-org">Petroleum Arrows</div>
+          <div class="exp-org">Arrows Petroleum · Cairo, Egypt</div>
         </div>
         <div class="exp-date">Sep 2026 – Oct 2026</div>
       </div>
       <ul class="exp-items">
-        <li>Working within the IT team on network and network security initiatives</li>
-        <li>Security review of company website, network infrastructure, and internal systems</li>
-        <li>Security scanning and vulnerability assessments, collaborating with senior engineers on security gaps</li>
-        <li>Supporting employee security awareness and education efforts</li>
+        <li>Conducted a security review of the company's public-facing website, network infrastructure, and internal systems, including vulnerability scanning and penetration testing</li>
+        <li>Authored remediation-tracking reports triaging findings by verified fix status, and collaborated with senior engineers to close identified security gaps</li>
+        <li>Supported employee security-awareness education efforts across the organization</li>
       </ul>
     </div>
   </div>
@@ -171,37 +172,61 @@
 <section id="projects">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number">04</div>
+      <div class="section-number" aria-hidden="true">04</div>
       <div class="section-eyebrow">What I've built</div>
       <div class="section-title"><span>Projects</span></div>
     </div>
     <div class="projects-grid">
       <div class="project-card reveal">
-        <div class="project-tag">Cloud · DevOps</div>
-        <div class="project-title">Cloud Resume on AKS</div>
-        <div class="project-desc">Deployed this portfolio site on Azure Kubernetes Service with a self-managed PostgreSQL database, automated TLS via cert-manager and Let's Encrypt, and a live visitor counter. Built with infrastructure-as-code using Kubernetes manifests across the full stack. CI/CD pipeline via GitHub Actions automatically builds the Docker image, pushes it to Azure Container Registry, and deploys to AKS on every push to main, secured with Azure Key Vault, Kubernetes NetworkPolicies, and Trivy image scanning.</div>
+        <div class="project-header">
+          <div>
+            <div class="project-tag">Cloud · DevOps · Security</div>
+            <div class="project-title">Cloud Resume — Azure Kubernetes Service</div>
+          </div>
+          <a href="https://github.com/Ninazu00/cloud-aks-resume" target="_blank" rel="noopener noreferrer" class="project-link">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+        <ul class="project-items">
+          <li>Deployed a full-stack portfolio site on AKS with a self-managed PostgreSQL StatefulSet, NGINX Ingress Controller, and automated TLS via cert-manager and Let's Encrypt</li>
+          <li>Authored all Kubernetes manifests from scratch (Namespace, Secret, ConfigMap, StatefulSet, Deployment, Services, Ingress) and validated locally on Minikube before AKS deployment</li>
+          <li>Implemented defence-in-depth rate limiting via NGINX ingress annotations and express-rate-limit, with HTTPS redirect enforced at the ingress layer</li>
+          <li>Replaced Kubernetes Secrets with Azure Key Vault via the Secrets Store CSI Driver, injecting secrets at startup using OIDC federated identity with zero hardcoded credentials</li>
+          <li>Enforced namespace micro-segmentation with default-deny Kubernetes NetworkPolicies and built a GitHub Actions CI/CD pipeline with Trivy scanning gating deploys on HIGH/CRITICAL CVEs</li>
+          <li>Deployed a Prometheus + Grafana observability stack (kube-prometheus-stack) with persistent storage and a TLS-secured Grafana subdomain provisioned via cert-manager</li>
+        </ul>
+        <p class="project-note">
+          Currently hosted on Azure Container Apps with Supabase PostgreSQL for lightweight production operations (<a href="https://github.com/Ninazu00/aca-cloud-resume" target="_blank" rel="noopener noreferrer">aca-cloud-resume</a>).
+        </p>
         <div class="project-tech">
           <span class="tech-pill">Kubernetes</span>
           <span class="tech-pill">AKS</span>
           <span class="tech-pill">Docker</span>
           <span class="tech-pill">Node.js</span>
           <span class="tech-pill">PostgreSQL</span>
-          <span class="tech-pill">NGINX Ingress</span>
+          <span class="tech-pill">NGINX</span>
           <span class="tech-pill">cert-manager</span>
-          <span class="tech-pill">Azure</span>
-          <span class="tech-pill">ACR</span>
+          <span class="tech-pill">Azure Key Vault</span>
+          <span class="tech-pill">NetworkPolicies</span>
           <span class="tech-pill">GitHub Actions</span>
-          <span class="tech-pill">CI/CD</span>
+          <span class="tech-pill">Trivy</span>
+          <span class="tech-pill">Prometheus</span>
+          <span class="tech-pill">Grafana</span>
+          <span class="tech-pill">Helm</span>
+          <span class="tech-pill">Minikube</span>
         </div>
       </div>
+
       <div class="project-card reveal reveal-delay-1">
-        <div class="project-tag">Web Security</div>
-        <div class="project-title">CTF Challenge Winner</div>
-        <div class="project-desc">Competed and won first place in a web security Capture the Flag event hosted by the IEEE BUE Student Branch, demonstrating offensive security skills.</div>
+        <div class="project-tag">Web Security · Offensive</div>
+        <div class="project-title">IEEE BUE Web Security CTF — 1st Place</div>
+        <div class="project-desc">Won first place (10,000 EGP cash prize) in a competitive Web Security Capture the Flag hosted by the IEEE BUE Student Branch, solving real-world web exploitation challenges.</div>
         <div class="project-tech">
           <span class="tech-pill">Web Security</span>
           <span class="tech-pill">CTF</span>
           <span class="tech-pill">Exploitation</span>
+          <span class="tech-pill">Burp Suite</span>
         </div>
       </div>
     </div>
@@ -212,13 +237,13 @@
 <section id="certifications">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number">05</div>
+      <div class="section-number" aria-hidden="true">05</div>
       <div class="section-eyebrow">Credentials</div>
       <div class="section-title"><span>Certifications</span></div>
     </div>
     <div class="certs-list">
       <div class="cert-row reveal">
-        <div class="cert-icon">
+        <div class="cert-icon" aria-hidden="true">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <div class="cert-info">
@@ -234,30 +259,30 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-name">Mohamed Ayman</div>
-  <div class="footer-title">Security Enthusiast · Cairo, Egypt</div>
+  <div class="footer-title">Network &amp; Cloud Security · Cairo, Egypt</div>
   <div class="footer-socials">
-    <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" class="footer-social">
-      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" rel="noopener noreferrer" class="footer-social">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
       LinkedIn
     </a>
-    <a href="https://github.com/Ninazu00" target="_blank" class="footer-social">
-      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+    <a href="https://github.com/Ninazu00" target="_blank" rel="noopener noreferrer" class="footer-social">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
       GitHub
     </a>
     <a href="mailto:ba.mohammad2005@gmail.com" class="footer-social">
-      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
       ba.mohammad2005@gmail.com
     </a>
     <a href="tel:+201206787986" class="footer-social">
-      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.88a16 16 0 0 0 6.22 6.22l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.88a16 16 0 0 0 6.22 6.22l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
       +20 120 678 7986
     </a>
-    <a href="https://docs.google.com/document/d/1a1KUI4DUzIR2LXsFx5fOYTIz4adH2HiBWvQ4JyQxqAU/edit?usp=sharing" target="_blank" class="footer-social">
-      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h6"/></svg>
+    <a href="https://docs.google.com/document/d/1a1KUI4DUzIR2LXsFx5fOYTIz4adH2HiBWvQ4JyQxqAU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="footer-social">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h6"/></svg>
       CV
     </a>
   </div>
-  <div class="orn"><i></i></div>
+  <div class="orn" aria-hidden="true"><i></i></div>
   <div class="footer-copy">© 2026 Mohamed Ayman · All rights reserved</div>
 </footer>
 
