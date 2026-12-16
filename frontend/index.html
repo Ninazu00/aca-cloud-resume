@@ -3,10 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mohamed Ayman — Network &amp; Cloud Security portfolio, offensive security experience, education, projects, and certifications.">
-<title>Mohamed Ayman — Network &amp; Cloud Security</title>
+<meta name="theme-color" content="#0a0f1a">
+<meta name="description" content="Mohamed Ayman — Cloud, Infrastructure &amp; Network Security portfolio. CCNA-certified Computer Science student (4.00 GPA), Offensive &amp; Network Security intern, Kubernetes/AWS/Terraform security builder.">
+<meta property="og:title" content="Mohamed Ayman — Cloud &amp; Network Security">
+<meta property="og:description" content="Cloud &amp; Network Security portfolio · Kubernetes, AWS, Terraform IaC Security, Offensive &amp; Network Security · Cairo, Egypt">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamedayman.work/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mohamed Ayman — Cloud &amp; Network Security">
+<meta name="twitter:description" content="Cloud &amp; Network Security portfolio · Kubernetes, AWS, Terraform IaC Security, Offensive &amp; Network Security · Cairo, Egypt">
+<title>Mohamed Ayman — Cloud &amp; Network Security</title>
+<link rel="canonical" href="https://mohamedayman.work/">
 <link rel="icon" type="image/png" href="images/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poiret+One&family=Josefin+Sans:wght@300;400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -16,13 +27,15 @@
   <a href="#hero" class="nav-logo" aria-label="Mohamed Ayman — Back to top">MA</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
     <li><a href="#certifications">Certs</a></li>
   </ul>
 </nav>
 
+<main>
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg" aria-hidden="true"></div>
@@ -32,11 +45,15 @@
   <div class="deco-corner br" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-plaque"><div class="hero-plaque-in">
-      <div class="hero-eyebrow">Welcome to my portfolio</div>
+      <div class="hero-eyebrow">Cloud &amp; Network Security Portfolio</div>
       <h1 class="hero-name">Mohamed<br><span>Ayman</span></h1>
       <div class="orn" aria-hidden="true"><i></i></div>
-      <p class="hero-tagline">Network &amp; Cloud Security · Offensive Security<br>Cairo, Egypt · BSc Computer Science at The British University in Egypt</p>
+      <p class="hero-tagline">Cloud &amp; Infrastructure Security · Network&nbsp;Security · Offensive&nbsp;Security<br>Cairo, Egypt · BSc (Hons) Computer Science (4.00&nbsp;GPA)</p>
     </div></div>
+    <div class="hero-actions">
+      <a href="#projects" class="hero-btn hero-btn-primary">Explore Projects</a>
+      <a href="https://docs.google.com/document/d/1a1KUI4DUzIR2LXsFx5fOYTIz4adH2HiBWvQ4JyQxqAU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="hero-btn">View Resume</a>
+    </div>
     <div class="visitor-badge">
       <span class="pulse" aria-hidden="true"></span>
       <span><span id="visitor-count" class="visitor-count">—</span> visitors have passed through here</span>
@@ -60,10 +77,10 @@
       <div class="about-text">
         <div class="about-greeting reveal">Hello there</div>
         <p class="about-bio reveal reveal-delay-1">
-          I'm Mohamed Ayman, a Computer Science student at The British University in Egypt pursuing a <strong>First Class Honours degree (4.00/4.00 GPA)</strong>. I'm currently an <strong>Offensive Security Intern at IP Protocol Inc</strong> and formerly a <strong>Network Security Intern at Arrows Petroleum</strong>, working across Android and web application penetration testing, network infrastructure security reviews, and vulnerability remediation.
+          I'm Mohamed Ayman, a final-year Computer Science student at The British University in Egypt (Networks &amp; Cybersecurity track, <strong>4.00/4.00 GPA · First Class Honours</strong>). My focus is <strong>Cloud &amp; Infrastructure Security Engineering</strong> backed by deep networking fundamentals and hands-on offensive testing.
         </p>
         <p class="about-bio reveal reveal-delay-2">
-          I have a strong foundation in cryptography, network protocols, operating systems, data structures, and algorithms, paired with hands-on cloud security engineering on Kubernetes and Azure — driven by understanding how systems break in order to defend them effectively.
+          Across internships at <strong>IP Protocol Inc</strong> (Offensive Security) and <strong>Arrows Petroleum</strong> (Network Security), I've tested production Android/React Native and web applications, evaluated enterprise network and perimeter security, deployed SPAN-based traffic visibility, and built security-hardened cloud workloads across Kubernetes, Azure, AWS, and Terraform.
         </p>
         <div class="social-links reveal reveal-delay-3">
           <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" rel="noopener noreferrer" class="social-btn">
@@ -84,46 +101,121 @@
           </a>
         </div>
       </div>
+      <div class="highlights-grid reveal reveal-delay-4">
+        <div class="highlight-card">
+          <div class="highlight-value">4.00 / 4.00</div>
+          <div class="highlight-label">First Class Honours GPA · BUE</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-value">CCNA</div>
+          <div class="highlight-label">Certified · AWS SCS-C03 In Progress</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-value">2 Roles</div>
+          <div class="highlight-label">Offensive &amp; Network Security Internships</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-value">1st Place</div>
+          <div class="highlight-label">IEEE BUE Web Security CTF (10,000 EGP)</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- EDUCATION -->
-<section id="education">
+<!-- SKILLS -->
+<section id="skills">
   <div class="container">
     <div class="section-header reveal">
       <div class="section-number" aria-hidden="true">02</div>
-      <div class="section-eyebrow">Academic background</div>
-      <div class="section-title"><span>Education</span></div>
+      <div class="section-eyebrow">Core capabilities</div>
+      <div class="section-title"><span>Technical Skills</span></div>
     </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="skill-title">Cloud &amp; Infrastructure Security</div>
+        </div>
+        <p class="skill-scope">Workload hardening, IAM &amp; secrets architecture, and IaC security validation.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Azure (AKS · ACA · Key Vault)</span>
+          <span class="tech-pill">AWS (ECS · ALB · KMS · IAM)</span>
+          <span class="tech-pill">Kubernetes</span>
+          <span class="tech-pill">NetworkPolicies</span>
+          <span class="tech-pill">OIDC Workload Identity</span>
+          <span class="tech-pill">Terraform</span>
+          <span class="tech-pill">Checkov</span>
+          <span class="tech-pill">Docker</span>
+          <span class="tech-pill">Helm</span>
+        </div>
+      </div>
 
-    <div class="edu-card reveal">
-      <div class="edu-card-header">
-        <div class="edu-institution">The British University in Egypt</div>
-        <div class="edu-date">Sep 2023 – Sep 2027</div>
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-head">
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="6" rx="1"/><rect x="2" y="15" width="20" height="6" rx="1"/><path d="M6 9v6"/><path d="M18 9v6"/><path d="M12 9v6"/></svg>
+          </div>
+          <div class="skill-title">Network Security &amp; Architecture</div>
+        </div>
+        <p class="skill-scope">Enterprise routing &amp; switching, segmented WAN/datacenter topologies, and traffic visibility.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Cisco CCNA</span>
+          <span class="tech-pill">GRE / IPsec VPN</span>
+          <span class="tech-pill">Spine-Leaf &amp; Hub-and-Spoke</span>
+          <span class="tech-pill">VLANs &amp; Rapid PVST+</span>
+          <span class="tech-pill">NGINX Ingress &amp; TLS</span>
+          <span class="tech-pill">cert-manager</span>
+          <span class="tech-pill">ntopng (SPAN / nDPI)</span>
+          <span class="tech-pill">Packet Tracer</span>
+        </div>
       </div>
-      <div class="edu-degree">BSc (Hons) in Computer Science · First Class Honours</div>
-      <ul class="edu-items">
-        <li><strong>4.00 / 4.00 GPA</strong></li>
-        <li>Relevant Courses: Ethical Hacking &amp; Penetration Testing <strong>A+</strong>, LAN/WAN Networks &amp; Network Protocols <strong>A+</strong>, Introduction to Cryptography and Systems Security <strong>A+</strong>, Wireless Networks and Wireless Network Security <strong>A+</strong>, Operating Systems <strong>A+</strong>, Data Structures &amp; Algorithms <strong>A+</strong>, Object Oriented Programming <strong>A+</strong></li>
-        <li>Student Representative from Prep Year (2023) – Current</li>
-      </ul>
-      <div class="award-badge">
-        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-        <span>First Place · Web Security CTF · IEEE BUE Student Branch · Prize: 10,000 EGP (L.E.)</span>
-      </div>
-    </div>
 
-    <div class="edu-card reveal reveal-delay-1">
-      <div class="edu-card-header">
-        <div class="edu-institution">Saint Peter's International School</div>
-        <div class="edu-date">Obtained Jul 2023</div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-head">
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+          <div class="skill-title">Offensive &amp; Application Security</div>
+        </div>
+        <p class="skill-scope">Mobile &amp; web penetration testing, runtime instrumentation, and remediation triage.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Android / React Native</span>
+          <span class="tech-pill">Frida</span>
+          <span class="tech-pill">JADX</span>
+          <span class="tech-pill">Burp Suite</span>
+          <span class="tech-pill">RASP &amp; SSL Pinning Bypass</span>
+          <span class="tech-pill">Web Exploitation</span>
+          <span class="tech-pill">Nmap</span>
+          <span class="tech-pill">ffuf</span>
+          <span class="tech-pill">Nikto</span>
+          <span class="tech-pill">NetExec</span>
+          <span class="tech-pill">Kali Linux</span>
+        </div>
       </div>
-      <div class="edu-degree">Cognia Accredited American Diploma · 4.0 GPA</div>
-      <ul class="edu-items">
-        <li>English: <strong>99.0%</strong> · Adv. Math: <strong>100.0%</strong> · Physics: <strong>100.0%</strong></li>
-        <li>ACT: <strong>30/36</strong> · Reading 35/36 · Math 29/36 · Writing 28/36 · Science 27/36</li>
-      </ul>
+
+      <div class="skill-card reveal reveal-delay-3">
+        <div class="skill-card-head">
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <div class="skill-title">DevSecOps, Automation &amp; Systems</div>
+        </div>
+        <p class="skill-scope">Automated CI/CD security gates, observability stacks, and systems programming.</p>
+        <div class="project-tech">
+          <span class="tech-pill">GitHub Actions</span>
+          <span class="tech-pill">Trivy CVE Gating</span>
+          <span class="tech-pill">Prometheus &amp; Grafana</span>
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Bash</span>
+          <span class="tech-pill">Node.js / Express</span>
+          <span class="tech-pill">PostgreSQL</span>
+          <span class="tech-pill">C++</span>
+          <span class="tech-pill">Linux (Ubuntu / WSL)</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -149,6 +241,14 @@
         <li>Conduct hands-on penetration testing across Android and web applications on real-world production apps, including SSL pinning bypass, static/dynamic analysis, and attack surface mapping</li>
         <li>Performed a full penetration test on a React Native fintech application using Frida, JADX, and Burp Suite, covering RASP bypass, manifest analysis, exported component exploitation, and traffic interception</li>
       </ul>
+      <div class="card-tags">
+        <span class="tech-pill">Android &amp; React Native</span>
+        <span class="tech-pill">Frida</span>
+        <span class="tech-pill">JADX</span>
+        <span class="tech-pill">Burp Suite</span>
+        <span class="tech-pill">SSL Pinning &amp; RASP Bypass</span>
+        <span class="tech-pill">Web App Pentesting</span>
+      </div>
     </div>
 
     <div class="exp-card reveal reveal-delay-1">
@@ -162,8 +262,16 @@
       <ul class="exp-items">
         <li>Conducted a security review of the company's public-facing website, network infrastructure, and internal systems, including vulnerability scanning and penetration testing</li>
         <li>Authored remediation-tracking reports triaging findings by verified fix status, and collaborated with senior engineers to close identified security gaps</li>
+        <li>Deployed open-source network traffic visibility using ntopng over core-switch SPAN port mirroring with custom nDPI rules to monitor internal endpoint traffic</li>
         <li>Supported employee security-awareness education efforts across the organization</li>
       </ul>
+      <div class="card-tags">
+        <span class="tech-pill">Network Security Review</span>
+        <span class="tech-pill">Vulnerability Triage</span>
+        <span class="tech-pill">Remediation Tracking</span>
+        <span class="tech-pill">ntopng / SPAN / nDPI</span>
+        <span class="tech-pill">Security Awareness</span>
+      </div>
     </div>
   </div>
 </section>
@@ -177,31 +285,47 @@
       <div class="section-title"><span>Projects</span></div>
     </div>
     <div class="projects-grid">
-      <div class="project-card reveal">
+      <div class="project-card featured reveal">
         <div class="project-header">
           <div>
-            <div class="project-tag">Cloud · DevOps · Security</div>
-            <div class="project-title">Cloud Resume — Azure Kubernetes Service</div>
+            <div class="project-tag">Cloud · Kubernetes · DevSecOps</div>
+            <div class="project-title">Cloud Resume — Security-Hardened AKS &amp; Live ACA Stack</div>
           </div>
-          <a href="https://github.com/Ninazu00/cloud-aks-resume" target="_blank" rel="noopener noreferrer" class="project-link">
-            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            <span>GitHub</span>
-          </a>
+          <div class="project-links">
+            <a href="https://github.com/Ninazu00/aks-cloud-resume" target="_blank" rel="noopener noreferrer" class="project-link">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>AKS Repo</span>
+            </a>
+            <a href="https://github.com/Ninazu00/aca-cloud-resume" target="_blank" rel="noopener noreferrer" class="project-link">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>Live ACA Repo</span>
+            </a>
+          </div>
+        </div>
+        <div class="arch-flow" aria-label="Security architecture flow">
+          <span class="arch-node">HTTPS / TLS (cert-manager)</span>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <span class="arch-node">NGINX Ingress + Rate Limiting</span>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <span class="arch-node">OIDC + Azure Key Vault CSI</span>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <span class="arch-node">NetworkPolicies (Default-Deny)</span>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <span class="arch-node">Trivy CI/CD Gate</span>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <span class="arch-node">Prometheus &amp; Grafana</span>
         </div>
         <ul class="project-items">
-          <li>Deployed a full-stack portfolio site on AKS with a self-managed PostgreSQL StatefulSet, NGINX Ingress Controller, and automated TLS via cert-manager and Let's Encrypt</li>
-          <li>Authored all Kubernetes manifests from scratch (Namespace, Secret, ConfigMap, StatefulSet, Deployment, Services, Ingress) and validated locally on Minikube before AKS deployment</li>
-          <li>Implemented defence-in-depth rate limiting via NGINX ingress annotations and express-rate-limit, with HTTPS redirect enforced at the ingress layer</li>
-          <li>Replaced Kubernetes Secrets with Azure Key Vault via the Secrets Store CSI Driver, injecting secrets at startup using OIDC federated identity with zero hardcoded credentials</li>
-          <li>Enforced namespace micro-segmentation with default-deny Kubernetes NetworkPolicies and built a GitHub Actions CI/CD pipeline with Trivy scanning gating deploys on HIGH/CRITICAL CVEs</li>
-          <li>Deployed a Prometheus + Grafana observability stack (kube-prometheus-stack) with persistent storage and a TLS-secured Grafana subdomain provisioned via cert-manager</li>
+          <li>Deployed a full-stack portfolio site on AKS with a self-managed PostgreSQL StatefulSet, NGINX Ingress Controller, and automated TLS via cert-manager and Let's Encrypt; authored all Kubernetes manifests from scratch and validated locally on Minikube.</li>
+          <li>Implemented defence-in-depth rate limiting via NGINX ingress annotations and express-rate-limit, with HTTPS redirect enforced at the ingress layer.</li>
+          <li>Replaced Kubernetes Secrets with Azure Key Vault via the Secrets Store CSI Driver, injecting secrets at startup using OIDC federated identity with zero hardcoded credentials.</li>
+          <li>Enforced namespace micro-segmentation with default-deny Kubernetes NetworkPolicies and built a GitHub Actions CI/CD pipeline with Trivy scanning gating deploys on HIGH/CRITICAL CVEs.</li>
+          <li>Deployed a Prometheus + Grafana observability stack (kube-prometheus-stack) with persistent storage and a TLS-secured Grafana subdomain; later migrated production hosting (mohamedayman.work) to Azure Container Apps + Supabase PostgreSQL to optimize runtime cost.</li>
         </ul>
-        <p class="project-note">
-          Currently hosted on Azure Container Apps with Supabase PostgreSQL for lightweight production operations (<a href="https://github.com/Ninazu00/aca-cloud-resume" target="_blank" rel="noopener noreferrer">aca-cloud-resume</a>).
-        </p>
         <div class="project-tech">
           <span class="tech-pill">Kubernetes</span>
           <span class="tech-pill">AKS</span>
+          <span class="tech-pill">Azure Container Apps</span>
           <span class="tech-pill">Docker</span>
           <span class="tech-pill">Node.js</span>
           <span class="tech-pill">PostgreSQL</span>
@@ -218,17 +342,131 @@
         </div>
       </div>
 
-      <div class="project-card reveal reveal-delay-1">
-        <div class="project-tag">Web Security · Offensive</div>
-        <div class="project-title">IEEE BUE Web Security CTF — 1st Place</div>
-        <div class="project-desc">Won first place (10,000 EGP cash prize) in a competitive Web Security Capture the Flag hosted by the IEEE BUE Student Branch, solving real-world web exploitation challenges.</div>
+      <div class="project-card featured reveal reveal-delay-1">
+        <div class="project-header">
+          <div>
+            <div class="project-tag">IaC Security · BSc Graduation Project</div>
+            <div class="project-title">Trust but Verify — Validated Terraform Remediation Pipeline</div>
+          </div>
+          <span class="project-status">In Progress · 2026–2027</span>
+        </div>
+        <p class="project-desc">Research and engineering pipeline testing a core IaC security thesis: a patch that clears a static scanner is not automatically safe to deploy — it can trigger destructive resource replacement or introduce regressions.</p>
+        <ul class="project-items">
+          <li>Engineered a multi-stage Python orchestrator combining Checkov static scanning, LLM-generated single-block HCL2 splicing, and deterministic verification gates (<code>terraform validate</code> → isolated Checkov rescan → before/after <code>terraform plan</code> diffing against Floci local AWS state).</li>
+          <li>Implemented deterministic verdict classification (<code>PASS</code> / <code>FLAGGED</code> / <code>REJECTED</code>) that flags replace-type or destructive Terraform plan actions for human review rather than blindly accepting scanner-clean patches.</li>
+          <li>Verified pipeline mechanics with 40 automated offline unit tests across 6 AWS misconfiguration fix classes (EC2 IMDSv2, EBS encryption replacement hazards, CloudWatch retention, Lambda X-Ray tracing, security group rules, and EC2 detailed monitoring).</li>
+        </ul>
         <div class="project-tech">
-          <span class="tech-pill">Web Security</span>
-          <span class="tech-pill">CTF</span>
-          <span class="tech-pill">Exploitation</span>
-          <span class="tech-pill">Burp Suite</span>
+          <span class="tech-pill">Terraform</span>
+          <span class="tech-pill">Checkov</span>
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">AWS</span>
+          <span class="tech-pill">Floci</span>
+          <span class="tech-pill">HCL2</span>
+          <span class="tech-pill">LLM Remediation</span>
+          <span class="tech-pill">Policy-as-Code</span>
+          <span class="tech-pill">Unit Testing</span>
         </div>
       </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-header">
+          <div>
+            <div class="project-tag">Cloud Security · AWS · Terraform</div>
+            <div class="project-title">Cloud-Native Identity &amp; Catalogue Service on AWS</div>
+          </div>
+          <a href="https://github.com/Ninazu00/cloud-security-team-38" target="_blank" rel="noopener noreferrer" class="project-link">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+        <ul class="project-items">
+          <li>Architected a 7-service AWS backend (ALB, ECS Fargate, ECR, KMS, Secrets Manager, SES outbox, CloudWatch) provisioned via Terraform (19 resources) and validated against Floci + PostgreSQL 17.</li>
+          <li>Implemented asymmetric RS256 JWT authentication exposed via JWKS, with KMS-sealed signing keys fetched from Secrets Manager and decrypted in memory at boot.</li>
+          <li>Designed hashed, rotating HttpOnly refresh tokens stored in PostgreSQL with reuse-detection session revocation across a 27-endpoint API contract.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-pill">AWS ECS Fargate</span>
+          <span class="tech-pill">ALB</span>
+          <span class="tech-pill">KMS</span>
+          <span class="tech-pill">Secrets Manager</span>
+          <span class="tech-pill">Terraform</span>
+          <span class="tech-pill">RS256 / JWKS</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-header">
+          <div>
+            <div class="project-tag">Network Security · Architecture</div>
+            <div class="project-title">Enterprise Multi-Site WAN &amp; Datacenter Network</div>
+          </div>
+        </div>
+        <ul class="project-items">
+          <li>Designed a redundant multi-site enterprise network connecting Cairo HQ to regional branches under a $50,000 hardware budget using dual-ISP edge firewalls and hub-and-spoke GRE/IPsec failover tunnels.</li>
+          <li>Engineered a resilient campus core with full-mesh core/distribution switching, dual-homed floor access switches, Rapid PVST+, and /24 per-VLAN segmentation.</li>
+          <li>Built a spine-leaf datacenter switching fabric with dual-homed server uplinks for predictable east-west throughput and fault isolation.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-pill">GRE / IPsec VPN</span>
+          <span class="tech-pill">Spine-Leaf</span>
+          <span class="tech-pill">Dual-ISP Edge Firewalls</span>
+          <span class="tech-pill">Rapid PVST+</span>
+          <span class="tech-pill">VLAN Segmentation</span>
+          <span class="tech-pill">Cisco Packet Tracer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number" aria-hidden="true">05</div>
+      <div class="section-eyebrow">Academic background</div>
+      <div class="section-title"><span>Education</span></div>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-card-header">
+        <div class="edu-institution">The British University in Egypt</div>
+        <div class="edu-date">Sep 2023 – Sep 2027</div>
+      </div>
+      <div class="edu-degree">BSc (Hons) in Computer Science · Networks &amp; Cybersecurity · First Class Honours</div>
+      <ul class="edu-items">
+        <li><strong>4.00 / 4.00 GPA</strong></li>
+        <li>Student Representative from Prep Year (2023) – Current</li>
+      </ul>
+      <div class="course-block-label">Relevant Coursework</div>
+      <div class="course-grid">
+        <span class="course-chip">Ethical Hacking &amp; Penetration Testing <span class="course-grade">A+</span></span>
+        <span class="course-chip">LAN/WAN Networks &amp; Network Protocols <span class="course-grade">A+</span></span>
+        <span class="course-chip">Cryptography &amp; Systems Security <span class="course-grade">A+</span></span>
+        <span class="course-chip">Wireless Networks &amp; Security <span class="course-grade">A+</span></span>
+        <span class="course-chip">Operating Systems <span class="course-grade">A+</span></span>
+        <span class="course-chip">Data Structures &amp; Algorithms <span class="course-grade">A+</span></span>
+        <span class="course-chip">Object Oriented Programming <span class="course-grade">A+</span></span>
+      </div>
+      <div class="award-badge">
+        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        <span>First Place · Web Security CTF · IEEE BUE Student Branch · Prize: 10,000 EGP (L.E.)</span>
+      </div>
+    </div>
+
+    <div class="edu-card reveal reveal-delay-1">
+      <div class="edu-card-header">
+        <div class="edu-institution">Saint Peter's International School</div>
+        <div class="edu-date">Obtained Jul 2023</div>
+      </div>
+      <div class="edu-degree">Cognia Accredited American Diploma · 4.0 GPA</div>
+      <ul class="edu-items">
+        <li>English: <strong>99.0%</strong> · Adv. Math: <strong>100.0%</strong> · Physics: <strong>100.0%</strong></li>
+        <li>ACT: <strong>30/36</strong> · Reading 35/36 · Math 29/36 · Writing 28/36 · Science 27/36</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -237,7 +475,7 @@
 <section id="certifications">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-number" aria-hidden="true">05</div>
+      <div class="section-number" aria-hidden="true">06</div>
       <div class="section-eyebrow">Credentials</div>
       <div class="section-title"><span>Certifications</span></div>
     </div>
@@ -252,14 +490,26 @@
         </div>
         <div class="cert-badge earned">Earned</div>
       </div>
+
+      <div class="cert-row reveal reveal-delay-1">
+        <div class="cert-icon" aria-hidden="true">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">AWS Certified Security – Specialty (SCS-C03)</div>
+          <div class="cert-org">Amazon Web Services · Target May 2027</div>
+        </div>
+        <div class="cert-badge progress">In Progress</div>
+      </div>
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-name">Mohamed Ayman</div>
-  <div class="footer-title">Network &amp; Cloud Security · Cairo, Egypt</div>
+  <div class="footer-title">Cloud &amp; Network Security · Cairo, Egypt</div>
   <div class="footer-socials">
     <a href="https://www.linkedin.com/in/mohamed-abdelaziz-716119a0" target="_blank" rel="noopener noreferrer" class="footer-social">
       <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
